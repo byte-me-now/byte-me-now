@@ -39,5 +39,5 @@ Right now, I'm focusing on building API-heavy applications, practicing advanced 
 
 ## Contact
 
-* **Telegram:** [@rxxmet](https://t.me)
+* **Telegram:** [@raxxmet](https://t.me)
 * **Email:** byte-me-web@proton.me
