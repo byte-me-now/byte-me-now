@@ -14,13 +14,19 @@
 <a href="https://beregovskiy-conservniy-zavod-vacancii.com/"><img src="./cannery.png" width="100%" alt="Каталог вакансий Береговского консервного завода"></a>
 <h3>Сайт вакансий</h3>
 <p>В командном проекте для портфолио отвечал за весь фронтенд сайта Береговского консервного завода. Подключил REST API, добавил фильтры, сортировку и переключение языков.</p>
-<p><code>Zustand</code> <code>Axios</code> <code>i18next</code></p>
-<a href="https://beregovskiy-conservniy-zavod-vacancii.com/"><strong>Открыть сайт ↗</strong></a>　·　<a href="https://github.com/byte-me-now/Cannery-Front">Код</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://messenger.arseniy.kirillovkv.ru/"><img src="./messenger.png" width="100%" alt="Страница входа в мессенджер Волна"></a>
 <h3>Волна — мессенджер</h3>
 <p>В личном проекте на Firebase реализовал чаты в реальном времени, поиск людей и заявки в друзья. История переписки подгружается по 50 сообщений.</p>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<p><code>Zustand</code> <code>Axios</code> <code>i18next</code></p>
+<a href="https://beregovskiy-conservniy-zavod-vacancii.com/"><strong>Открыть сайт ↗</strong></a>　·　<a href="https://github.com/byte-me-now/Cannery-Front">Код</a>
+</td>
+<td valign="top">
 <p><code>Firebase</code> <code>Tailwind CSS</code></p>
 <a href="https://messenger.arseniy.kirillovkv.ru/"><strong>Открыть «Волну» ↗</strong></a>　·　<a href="https://github.com/byte-me-now/messenger">Код</a>
 </td>
