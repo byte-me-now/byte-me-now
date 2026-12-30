@@ -1,43 +1,35 @@
-# Hey there 👋
+<a href="https://arseniy.kirillovkv.ru/"><img src="./cover.png" width="100%" alt="Арсений Кириллов — фронтенд-разработчик. React, TypeScript, Tailwind CSS, Framer Motion, Vite и Git."></a>
 
-I'm Arseniy, a frontend developer focused on building clean, responsive, and user-friendly web apps.
-
-I mostly work with React and TypeScript, using Tailwind CSS for styling and Framer Motion to bring interfaces to life with smooth animations. I'm also a big fan of Feature-Sliced Design (FSD) and always try to keep my project architecture clean and maintainable.
-
-Right now, I'm focusing on building API-heavy applications, practicing advanced FSD patterns, and sharpening my UI/UX design skills.
-
----
-
-## Tools & Tech
-
-* **Core:** React, TypeScript, JavaScript, Vite
-* **State & Forms:** Zustand, React Hook Form
-* **API & Backend:** REST API, Axios, Firebase, i18next
-* **Styling & Motion:** Tailwind CSS, Framer Motion
-* **Architecture:** Feature-Sliced Design (FSD mindset)
-* **Design & Tools:** Figma, Pixso, Git, Linux, npm
-
----
-
-## A Bit About Me
-
-* 🧩 I love clean architecture and writing code that is easy to understand
-* 📱 I care deeply about UI, UX, and making sure layouts are perfectly responsive
-* 📦 Currently working on a Portfolio Website and an API Dashboard built with FSD
-* 🚀 Always experimenting with new frontend tools and deep-diving into the React ecosystem
-
----
-
-## GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=byte-me-now&show_icons=true&theme=tokyonight&include_all_commits=true" height="150" alt="Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=byte-me-now&layout=compact&theme=tokyonight" height="150" alt="Languages" />
+<p align="center">
+  <a href="https://arseniy.kirillovkv.ru/"><strong>Портфолио ↗</strong></a>　·　<a href="https://arseniy.kirillovkv.ru/Arseniy_Kirillov_CV_RU.docx">Резюме ↓</a>　·　<a href="https://t.me/psallom">Telegram</a>　·　<a href="mailto:byte-me-web@proton.me">Почта</a>
 </p>
 
----
+Больше года разрабатываю интерфейсы на **React и TypeScript**. Мне нравится продумывать детали — от сортировки вакансий до того, как подгружаются старые сообщения в чате.
 
-## Contact
+## Избранные проекты
 
-* **Telegram:** [@psallom](https://t.me)
-* **Email:** byte-me-web@proton.me
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://beregovskiy-conservniy-zavod-vacancii.com/"><img src="./cannery.png" width="100%" alt="Каталог вакансий Береговского консервного завода"></a>
+<h3>Сайт вакансий</h3>
+<p>В командном проекте для портфолио отвечал за весь фронтенд сайта Береговского консервного завода. Подключил REST API, добавил фильтры, сортировку и переключение языков.</p>
+<p><code>Zustand</code> <code>Axios</code> <code>i18next</code></p>
+<a href="https://beregovskiy-conservniy-zavod-vacancii.com/"><strong>Открыть сайт ↗</strong></a>　·　<a href="https://github.com/byte-me-now/Cannery-Front">Код</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://messenger.arseniy.kirillovkv.ru/"><img src="./messenger.png" width="100%" alt="Страница входа в мессенджер Волна"></a>
+<h3>Волна — мессенджер</h3>
+<p>В личном проекте на Firebase реализовал чаты в реальном времени, поиск людей и заявки в друзья. История переписки подгружается по 50 сообщений.</p>
+<p><code>Firebase</code> <code>Tailwind CSS</code></p>
+<a href="https://messenger.arseniy.kirillovkv.ru/"><strong>Открыть «Волну» ↗</strong></a>　·　<a href="https://github.com/byte-me-now/messenger">Код</a>
+</td>
+</tr>
+</table>
+
+## Мой стек
+
+**Разработка**　 React, TypeScript, JavaScript, React Router, Feature-Sliced Design  
+**Данные и формы**　 REST API, Axios, Zustand, React Hook Form, Firebase  
+**Интерфейсы**　 Tailwind CSS, Framer Motion, i18next, Figma, Pixso  
+**Инструменты**　 Vite, Git, npm, Linux, Sentry
